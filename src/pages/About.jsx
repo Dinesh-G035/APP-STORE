@@ -1,7 +1,7 @@
 // import React from 'react'
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-
+import about from "../assets/tech.jpg";
 const About = () => {
   return (
     <>
@@ -28,7 +28,7 @@ const About = () => {
             </div>
           </div>
           <div className="about-img">
-            <img src="/src/assets/tech.jpg" alt="Technology" />
+            <img src={about} alt="Technology" />
           </div>
         </div>
 

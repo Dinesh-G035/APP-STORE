@@ -1,6 +1,7 @@
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { useNavigate } from "react-router-dom";
+import about from "../assets/tech.jpg";
 
 const Home = () => {
   const Navigate = useNavigate();
@@ -25,7 +26,7 @@ const Home = () => {
           </div>
         </div>
         <div className="home-image">
-          <img src="/src/assets/tech.jpg" alt="" />
+          <img src={about} alt="" />
         </div>
       </div>
       <div className="home-footer">
